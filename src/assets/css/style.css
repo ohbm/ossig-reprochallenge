@@ -484,6 +484,25 @@ img {
     var(--surface);
 }
 
+
+.scope-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 2.5rem;
+  align-items: center;
+}
+
+.scope-layout .section-heading {
+  margin-bottom: 0;
+}
+
+@media (max-width: 940px) {
+  .scope-layout {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+}
+
 .illustration-credit {
   margin: 0.85rem 0 0;
   color: var(--muted);

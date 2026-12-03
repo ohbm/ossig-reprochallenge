@@ -40,7 +40,7 @@ activeTab: about
     </div>
     <div class="intro-summary">
       <p>
-        Participants join forces in teams of two parties: a source party and a reproducing party. The source party provides a submitted OHBM abstract, procedures, code, and data when possible. The reproducing party independently re-runs or extends the analysis.
+        Participants join forces in teams of two parties: a source party and a reproducing party. The source party provides an OHBM abstract or related publication, along with procedures, code, and data. The reproducing party independently re-runs the same analysis on the same data.
       </p>
     </div>
   </div>
@@ -57,13 +57,13 @@ activeTab: about
       <article class="role-card">
         <p class="role-label">Source party</p>
         <h3>Share the original work</h3>
-        <p>Submit author and contact details, documentation, code, data descriptions, data links where available, data sharing possibilities, and links to the related abstract, preprint, or paper.</p>
+        <p>Submit author and contact details, documentation, code, a description of the data and how it can be accessed, and links to the related abstract, preprint, or paper.</p>
       </article>
 
       <article class="role-card">
         <p class="role-label">Reproducing party</p>
         <h3>Work through someone else's science</h3>
-        <p>Register your expertise and interests, then either pick a source party or get matched by OSSIG at the Open Science Room. Once paired, you independently work through their documentation, code, and available data to reproduce their work.</p>
+        <p>Register your expertise and interests, then either pick a source party or get matched by OSSIG at the Open Science Room. Once paired, you independently work through their documentation, code, and data to reproduce their results.</p>
       </article>
     </div>
 
@@ -127,37 +127,30 @@ activeTab: about
 </section>
 
 <section class="content-section container" aria-labelledby="types-title">
-  <div class="section-heading">
-    <div class="section-kicker">Challenge scope</div>
-    <h2 id="types-title">Types of reproduction</h2>
-    <p>The specific type of reproduction is determined by the availability of the original data.</p>
+  <div class="scope-layout">
+    <div class="section-heading">
+      <div class="section-kicker">Challenge scope</div>
+      <h2 id="types-title">What we mean by reproduction</h2>
+      <p>In this challenge, the reproducing party runs the <strong>same analysis on the same data</strong> as the source party.</p>
+      <p>Running the analysis on new or independent data (replication) is not part of the challenge.</p>
+    </div>
+
+    <div>
+      <article class="type-card">
+        <h3>Reproducibility</h3>
+        <img
+          class="type-illustration"
+          src="{{ '/assets/images/reproducible-definition-turing-way_OSSIG.png' | url }}"
+          alt="Illustration showing reproducibility as the same data and same analysis"
+        />
+        <p>Running the same analysis on the same data.</p>
+      </article>
+
+      <p class="illustration-credit">
+        Adapted from The Turing Way Community. Original illustration created by Scriberia with The Turing Way community, used under a CC-BY 4.0 licence. DOI: 10.5281/zenodo.3332807
+      </p>
+    </div>
   </div>
-
-  <div class="type-grid">
-    <article class="type-card">
-      <h3>Reproducibility</h3>
-      <img
-        class="type-illustration"
-        src="{{ '/assets/images/reproducible-definition-turing-way_OSSIG.png' | url }}"
-        alt="Illustration showing reproducibility as the same data and same analysis"
-      />
-      <p>Running the same analysis on the same data.</p>
-    </article>
-    <article class="type-card">
-      <h3>Replicability</h3>
-      <img
-        class="type-illustration"
-        src="{{ '/assets/images/replicable-definition-turing-way_OSSIG.png' | url }}"
-        alt="Illustration showing replicability as different data and same analysis"
-      />
-      <p>Running the same analysis on independent data.</p>
-    </article>
-  </div>
-
-  <p class="illustration-credit">
-    Adapted from The Turing Way Community. Original illustration created by Scriberia with The Turing Way community, used under a CC-BY 4.0 licence. DOI: 10.5281/zenodo.3332807
-  </p>
-
 </section>
 
 <section class="content-section container edition-switcher" aria-labelledby="editions-title">
@@ -388,7 +381,7 @@ activeTab: about
       <p>How are the results evaluated...?</p>
     </div>
     <div class="evaluation-chat-row evaluation-chat-row-right">
-      <p>Outcomes are evaluated based on how closely replication matches the original work, the transparency and openness of the source work, and additional outputs such as software or publications.</p>
+      <p>Outcomes are evaluated based on hhow closely the reproduction matches the original work, the transparency and openness of the source work, and additional outputs such as software or publications.</p>
       <img src="{{ '/assets/images/chat-line-svgrepo-com.svg' | url }}" alt="" />
     </div>
     <div class="evaluation-chat-row evaluation-chat-row-right">
