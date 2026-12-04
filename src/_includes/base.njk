@@ -30,6 +30,8 @@
 
         <nav id="site-nav" class="site-nav" aria-label="Primary navigation">
           <a href="{{ '/' | url }}" {% if activeTab == 'about' %}aria-current="page"{% endif %}>About</a>
+                    <a href="{{ '/2026-edition/' | url }}" {% if activeTab == 'edition-2026' %}aria-current="page"{% endif %}>2026 Edition</a>
+          <a href="{{ '/2027-edition/' | url }}" {% if activeTab == 'edition-2027' %}aria-current="page"{% endif %}>2027 Edition</a>
           <a href="{{ '/source-projects/' | url }}" {% if activeTab == 'source-projects' %}aria-current="page"{% endif %}>Source Projects</a>
           <a href="{{ '/contact/' | url }}" {% if activeTab == 'contact' %}aria-current="page"{% endif %}>Contact</a>
         </nav>

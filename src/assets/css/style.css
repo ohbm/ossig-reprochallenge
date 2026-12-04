@@ -484,6 +484,25 @@ img {
     var(--surface);
 }
 
+
+.scope-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 2.5rem;
+  align-items: center;
+}
+
+.scope-layout .section-heading {
+  margin-bottom: 0;
+}
+
+@media (max-width: 940px) {
+  .scope-layout {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+}
+
 .illustration-credit {
   margin: 0.85rem 0 0;
   color: var(--muted);
@@ -1223,6 +1242,64 @@ img {
 
 @media (max-width: 620px) {
   .timeline-list {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+/* Edition pages and the edition cards on the About page */
+.edition-header {
+  max-width: none;
+  padding-inline: 0;
+  text-align: left;
+}
+
+.edition-projects-link {
+  display: inline-block;
+  margin-top: 1rem;
+  color: var(--secondary);
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.edition-projects-link:hover,
+.edition-projects-link:focus-visible {
+  text-decoration: underline;
+}
+
+.edition-links {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.edition-link-card {
+  display: grid;
+  gap: 0.4rem;
+  border: 1px solid var(--line);
+  border-top: 4px solid var(--accent);
+  border-radius: var(--radius);
+  background: var(--surface);
+  padding: 1.35rem;
+  box-shadow: var(--shadow-soft);
+  text-decoration: none;
+  color: var(--muted);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.edition-link-card strong {
+  font-size: 1.4rem;
+  color: var(--primary);
+}
+
+.edition-link-card:hover,
+.edition-link-card:focus-visible {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px rgba(9, 37, 61, 0.12);
+}
+
+@media (max-width: 620px) {
+  .edition-links {
     grid-template-columns: 1fr;
   }
 }

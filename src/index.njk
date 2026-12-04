@@ -40,7 +40,7 @@ activeTab: about
     </div>
     <div class="intro-summary">
       <p>
-        Participants join forces in teams of two parties: a source party and a reproducing party. The source party provides a submitted OHBM abstract, procedures, code, and data when possible. The reproducing party independently re-runs or extends the analysis.
+        Participants join forces in teams of two parties: a source party and a reproducing party. The source party provides an OHBM abstract or related publication, along with procedures, code, and data. The reproducing party independently re-runs the same analysis on the same data.
       </p>
     </div>
   </div>
@@ -57,13 +57,13 @@ activeTab: about
       <article class="role-card">
         <p class="role-label">Source party</p>
         <h3>Share the original work</h3>
-        <p>Submit author and contact details, documentation, code, data descriptions, data links where available, data sharing possibilities, and links to the related abstract, preprint, or paper.</p>
+        <p>Submit author and contact details, documentation, code, a description of the data and how it can be accessed, and links to the related abstract, preprint, or paper.</p>
       </article>
 
       <article class="role-card">
         <p class="role-label">Reproducing party</p>
         <h3>Work through someone else's science</h3>
-        <p>Register your expertise and interests, then either pick a source party or get matched by OSSIG at the Open Science Room. Once paired, you independently work through their documentation, code, and available data to reproduce their work.</p>
+        <p>Register your expertise and interests, then either pick a source party or get matched by OSSIG at the Open Science Room. Once paired, you independently work through their documentation, code, and data to reproduce their results.</p>
       </article>
     </div>
 
@@ -127,260 +127,53 @@ activeTab: about
 </section>
 
 <section class="content-section container" aria-labelledby="types-title">
-  <div class="section-heading">
-    <div class="section-kicker">Challenge scope</div>
-    <h2 id="types-title">Types of reproduction</h2>
-    <p>The specific type of reproduction is determined by the availability of the original data.</p>
+  <div class="scope-layout">
+    <div class="section-heading">
+      <div class="section-kicker">Challenge scope</div>
+      <h2 id="types-title">What we mean by reproduction</h2>
+      <p>In this challenge, the reproducing party runs the <strong>same analysis on the same data</strong> as the source party.</p>
+      <p>Running the analysis on new or independent data (replication) is not part of the challenge.</p>
+    </div>
+
+    <div>
+      <article class="type-card">
+        <h3>Reproducibility</h3>
+        <img
+          class="type-illustration"
+          src="{{ '/assets/images/reproducible-definition-turing-way_OSSIG.png' | url }}"
+          alt="Illustration showing reproducibility as the same data and same analysis"
+        />
+        <p>Running the same analysis on the same data.</p>
+      </article>
+
+      <p class="illustration-credit">
+        Adapted from The Turing Way Community. Original illustration created by Scriberia with The Turing Way community, used under a CC-BY 4.0 licence. DOI: 10.5281/zenodo.3332807
+      </p>
+    </div>
   </div>
-
-  <div class="type-grid">
-    <article class="type-card">
-      <h3>Reproducibility</h3>
-      <img
-        class="type-illustration"
-        src="{{ '/assets/images/reproducible-definition-turing-way_OSSIG.png' | url }}"
-        alt="Illustration showing reproducibility as the same data and same analysis"
-      />
-      <p>Running the same analysis on the same data.</p>
-    </article>
-    <article class="type-card">
-      <h3>Replicability</h3>
-      <img
-        class="type-illustration"
-        src="{{ '/assets/images/replicable-definition-turing-way_OSSIG.png' | url }}"
-        alt="Illustration showing replicability as different data and same analysis"
-      />
-      <p>Running the same analysis on independent data.</p>
-    </article>
-  </div>
-
-  <p class="illustration-credit">
-    Adapted from The Turing Way Community. Original illustration created by Scriberia with The Turing Way community, used under a CC-BY 4.0 licence. DOI: 10.5281/zenodo.3332807
-  </p>
-
 </section>
 
-<section class="content-section container edition-switcher" aria-labelledby="editions-title">
+<section class="content-section container" aria-labelledby="editions-title">
   <div class="section-heading">
     <div class="section-kicker">Editions</div>
-    <h2 id="editions-title">Choose an edition</h2>
-    <p>The challenge runs in overlapping editions. Pick one to see its steps, dates and timeline.</p>
+    <h2 id="editions-title">Choose your edition</h2>
+    <p>Each edition starts at one OHBM meeting and ends with results presented at the next. See each edition's page for how to take part, key dates and its timeline.</p>
   </div>
 
-  <div class="edition-tabs" role="tablist" aria-label="Challenge editions" data-tabs>
-    <button type="button" role="tab" id="tab-2025-2027" aria-controls="edition-2025-2027" aria-selected="true">2025–2027 edition</button>
-    <button type="button" role="tab" id="tab-2026-2028" aria-controls="edition-2026-2028" aria-selected="false">2026–2028 edition</button>
+  <div class="edition-links">
+    <a class="edition-link-card" href="{{ '/2026-edition/' | url }}">
+      <span class="role-label">OHBM 2026 → OHBM 2027</span>
+      <strong>2026 Edition</strong>
+      <span>Teams formed at OHBM 2026 present their results at OHBM 2027.</span>
+    </a>
+    <a class="edition-link-card" href="{{ '/2027-edition/' | url }}">
+      <span class="role-label">OHBM 2027 → OHBM 2028</span>
+      <strong>2027 Edition</strong>
+      <span>Teams formed at OHBM 2027 present their results at OHBM 2028.</span>
+    </a>
   </div>
 </section>
 
-<!-- ===== 2025–2027 edition ===== -->
-<div id="edition-2025-2027" class="edition-panel" role="tabpanel" aria-labelledby="tab-2025-2027">
-  <section class="content-section section-band" aria-labelledby="participate-title">
-    <div class="container participate-layout">
-      <div>
-        <div class="section-kicker">How to participate</div>
-        <h2 id="participate-title">Register through the OSSIG GitHub template</h2>
-        <p>
-          Both source and reproducing parties register by opening an issue on the OSSIG GitHub page and selecting their role in the template.
-        </p>
-      </div>
-
-      <div class="steps-list" aria-label="Participation steps">
-        <div class="step-item">
-          <span>1</span>
-          <p>Submit an OHBM 2026 abstract or register your reproduction expertise.</p>
-        </div>
-        <div class="step-item">
-          <span>2</span>
-          <p>OSSIG supports team formation based on expertise and interests.</p>
-        </div>
-        <div class="step-item">
-          <span>3</span>
-          <p>Teams may hold one brief introduction meeting to clarify scope and logistics.</p>
-        </div>
-      </div>
-
-      <a
-        class="cta cta-small"
-        href="https://github.com/ohbm/ossig/issues/new?template=reproducibility_challenge.yml"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        Sign Up for the Challenge
-      </a>
-    </div>
-  </section>
-
-  <section class="content-section container" aria-labelledby="conference-title">
-    <div class="section-heading">
-      <div class="section-kicker">OHBM 2026</div>
-      <h2 id="conference-title">Before and during the OHBM 2026</h2>
-    </div>
-
-    <div class="conference-grid">
-      <article class="conference-card">
-        <h3>Before the conference</h3>
-        <p>
-          Source parties complete their submission details. They are also invited to add a Reproducibility Challenge logo with a
-          <a class="qr-preview-link" href="{{ '/assets/images/reproducibility_qr_ossig.png' | url }}" onclick="event.preventDefault();">
-            QR code
-            <span class="qr-preview-popup" aria-hidden="true">
-              <img src="{{ '/assets/images/reproducibility_qr_ossig.png' | url }}" alt="" />
-            </span>
-          </a>
-          to their poster, linking to the challenge website.
-        </p>
-      </article>
-
-      <article class="conference-card">
-        <h3>During the poster sessions</h3>
-        <p>
-          This signals to potential reproducing parties that the work is available for reproduction. Interested participants can scan the
-          <a class="qr-preview-link" href="{{ '/assets/images/reproducibility_qr_ossig.png' | url }}" onclick="event.preventDefault();">
-            QR code
-            <span class="qr-preview-popup" aria-hidden="true">
-              <img src="{{ '/assets/images/reproducibility_qr_ossig.png' | url }}" alt="" />
-            </span>
-          </a>
-          to visit the challenge website and register. Team formation can take place during the poster sessions, the dedicated Open Science Room session, or at any other point during the conference.
-        </p>
-      </article>
-    </div>
-  </section>
-
-  <section class="content-section container" aria-labelledby="timeline-title">
-    <div class="section-heading">
-      <div class="section-kicker">Timeline</div>
-      <h2 id="timeline-title">From OHBM 2026 submissions to OHBM 2027 outcomes</h2>
-    </div>
-
-    <div class="timeline-visual">
-      <img
-        class="timeline-illustration"
-        src="{{ '/assets/images/reproducible_challenge_OSSIG_Timeline.png' | url }}"
-        alt="OHBM Reproducibility Challenge timeline"
-      />
-      <button class="timeline-dot" style="--dot-x: 37.6%; --dot-y: 47.8%;" type="button" aria-label="OHBM 2026, June 14 to 18 2026">
-        <span class="timeline-popup" role="tooltip">
-          <strong>OHBM 2026</strong>
-          <span>Teams are formed and confirmed during or shortly after the meeting.</span>
-        </span>
-      </button>
-      <button class="timeline-dot timeline-dot-large" style="--dot-x: 53.7%; --dot-y: 53.6%;" type="button" aria-label="Reproduction phase">
-        <span class="timeline-popup" role="tooltip">
-          <strong>Reproduction phase</strong>
-          <span>Once teams are established, the reproducing party works through the source work using the available procedures, code, and data. Teams may hold one brief introduction meeting to clarify scope and logistics, but no further consultation with the source party is allowed.</span>
-        </span>
-      </button>
-      <button class="timeline-dot" style="--dot-x: 67.7%; --dot-y: 47.8%;" type="button" aria-label="OHBM abstract deadline, December 2026">
-        <span class="timeline-popup" role="tooltip">
-          <strong>Abstract deadline for OHBM 2027</strong>
-          <span>Teams are invited to collaboratively submit an abstract describing results to both the OHBM abstract portal and OSSIG.</span>
-        </span>
-      </button>
-      <button class="timeline-dot" style="--dot-x: 85.5%; --dot-y: 47.8%;" type="button" aria-label="OHBM 2027">
-        <span class="timeline-popup timeline-popup-left" role="tooltip">
-          <strong>OHBM 2027 Open Science Room</strong>
-          <span>OSSIG will host a dedicated session during Open Science Room to present teams and reflect on what was learned.</span>
-        </span>
-      </button>
-    </div>
-  </section>
-</div>
-
-<!-- ===== 2026–2028 edition ===== -->
-<div id="edition-2026-2028" class="edition-panel" role="tabpanel" aria-labelledby="tab-2026-2028">
-  <section class="content-section section-band" aria-labelledby="participate-title-2028">
-    <div class="container participate-layout">
-      <div>
-        <div class="section-kicker">How to participate</div>
-        <h2 id="participate-title-2028">Register through the OSSIG GitHub template</h2>
-        <p>
-          Both source and reproducing parties register by opening an issue on the OSSIG GitHub page and selecting their role in the template.
-        </p>
-      </div>
-
-      <div class="steps-list" aria-label="Participation steps">
-        <div class="step-item">
-          <span>1</span>
-          <p>Submit an OHBM 2027 abstract or register your reproduction expertise.</p>
-        </div>
-        <div class="step-item">
-          <span>2</span>
-          <p>OSSIG supports team formation based on expertise and interests.</p>
-        </div>
-        <div class="step-item">
-          <span>3</span>
-          <p>Teams may hold one brief introduction meeting to clarify scope and logistics.</p>
-        </div>
-      </div>
-
-      <a
-        class="cta cta-small"
-        href="https://github.com/ohbm/ossig/issues/new?template=reproducibility_challenge.yml"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        Sign Up for the Challenge
-      </a>
-    </div>
-  </section>
-
-  <section class="content-section container" aria-labelledby="conference-title-2028">
-    <div class="section-heading">
-      <div class="section-kicker">OHBM 2027</div>
-      <h2 id="conference-title-2028">Before and during the OHBM 2027</h2>
-    </div>
-
-    <div class="conference-grid">
-      <article class="conference-card">
-        <h3>Before the conference</h3>
-        <p>
-          Source parties complete their submission details. They are also invited to add a Reproducibility Challenge logo with a QR code to their poster, linking to the challenge website.
-        </p>
-      </article>
-
-      <article class="conference-card">
-        <h3>During the poster sessions</h3>
-        <p>
-          The QR code signals to potential reproducing parties that the work is available for reproduction. Interested participants can scan it to visit the challenge website and register. Team formation can take place during the poster sessions, the dedicated Open Science Room session, or at any other point during the conference.
-        </p>
-      </article>
-    </div>
-  </section>
-
-  <section class="content-section container" aria-labelledby="timeline-title-2028">
-    <div class="section-heading">
-      <div class="section-kicker">Timeline</div>
-      <h2 id="timeline-title-2028">From OHBM 2027 submissions to OHBM 2028 outcomes</h2>
-    </div>
-
-    <ol class="timeline-list">
-      <li>
-        <strong>OHBM 2027</strong>
-        <span class="timeline-date">June 26 - June 30 </span>
-        <p>Teams are formed and confirmed during or shortly after the meeting.</p>
-      </li>
-      <li>
-        <strong>Reproduction phase</strong>
-        <span class="timeline-date">After team formation</span>
-        <p>The reproducing party works through the source work using the available procedures, code, and data. Teams may hold one brief introduction meeting, but no further consultation with the source party is allowed.</p>
-      </li>
-      <li>
-        <strong>Abstract for 2028 edition</strong>
-        <span class="timeline-date">Date TBA</span>
-        <p>Teams are invited to collaboratively submit an abstract describing results to both the OSSIG.</p>
-      </li>
-      <li>
-        <strong>OHBM 2028 Open Science Room</strong>
-        <span class="timeline-date">Dates TBA</span>
-        <p>OSSIG will host a dedicated session during the Open Science Room to present teams and reflect on what was learned.</p>
-      </li>
-    </ol>
-  </section>
-</div>
-
-<!-- Shared by both editions -->
 <section class="content-section container" aria-label="How results are evaluated">
   <div class="evaluation-chat" aria-label="Evaluation notes">
     <div class="evaluation-chat-row evaluation-chat-row-left">
@@ -388,7 +181,7 @@ activeTab: about
       <p>How are the results evaluated...?</p>
     </div>
     <div class="evaluation-chat-row evaluation-chat-row-right">
-      <p>Outcomes are evaluated based on how closely replication matches the original work, the transparency and openness of the source work, and additional outputs such as software or publications.</p>
+      <p>Outcomes are evaluated based on hhow closely the reproduction matches the original work, the transparency and openness of the source work, and additional outputs such as software or publications.</p>
       <img src="{{ '/assets/images/chat-line-svgrepo-com.svg' | url }}" alt="" />
     </div>
     <div class="evaluation-chat-row evaluation-chat-row-right">
@@ -412,4 +205,15 @@ activeTab: about
   </div>
 </section>
 
-<script src="{{ '/assets/js/edition-tabs.js' | url }}" defer></script>
+<script>
+  // Old links to the edition tabs now open the edition pages.
+  (function() {
+    const moved = {
+      '#edition-2025-2027': "{{ '/2026-edition/' | url }}",
+      '#edition-2026-2028': "{{ '/2027-edition/' | url }}"
+    };
+    if (moved[window.location.hash]) {
+      window.location.replace(moved[window.location.hash]);
+    }
+  })();
+</script>
