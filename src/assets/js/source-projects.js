@@ -3,7 +3,7 @@ const GITHUB_REPO = "ohbm/ossig";
 
 function parseIssueField(body, fieldName) {
   const escapedFieldName = fieldName.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
-  const regex = new RegExp(`###\\s*${escapedFieldName}\\s*\\n+([\\s\\S]*?)(?=\\n###|$)`, "i");
+  const regex = new RegExp(`###\\s*(?:\\d+[a-z]?\\.\\s*)?${escapedFieldName}\\s*\\n+([\\s\\S]*?)(?=\\n###|$)`, "i");
   const match = body.match(regex);
   return match ? match[1].trim() : null;
 }
@@ -68,11 +68,16 @@ async function fetchSourceProjects(panel) {
       .map((issue) => {
         const body = issue.body || "";
         const submittingAs = parseIssueField(body, "I am submitting as:");
-        const sourceTitle = parseIssueField(body, "Title of Your Source Work / Project");
+        const sourceTitle =
+          parseIssueField(body, "Title of Your Source Work / Project") ||
+          parseIssueField(body, "Title of your source work");
 
         return {
           title: sourceTitle,
-          isSourceParty: submittingAs ? submittingAs.toLowerCase().includes("source party") : false,
+          // The 2027 form has no role dropdown: every issue from it is a source party submission.
+          isSourceParty: submittingAs
+            ? submittingAs.toLowerCase().includes("source party")
+            : Boolean(sourceTitle),
           htmlUrl: issue.html_url
         };
       })
